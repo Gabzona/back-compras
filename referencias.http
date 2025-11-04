@@ -1,0 +1,13 @@
+###COMPRAS
+
+GET http://localhost:8000/compras
+
+###COMPRAS
+POST http://localhost:8000/compras
+Content-Type: application/json
+
+{
+    "price": "120",
+    "name": "queijo de minas",
+    "description": "melhor queijo do brasil!"
+}
